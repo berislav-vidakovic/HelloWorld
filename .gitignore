@@ -1,0 +1,7 @@
+frontend/node_modules/
+
+backend/cs/bin/ 
+backend/cs/obj/
+backend/cs/.vs/
+
+*.sln
